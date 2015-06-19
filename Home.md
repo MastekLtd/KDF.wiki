@@ -1,4 +1,2 @@
 Welcome to the KDF wiki!
-* [[Introduction]]
-* [[Technologies Used]]
-* [[Setup Instruction]]
+* [[STANFORD NLP FOR BIOLOGICAL TEXT AND DISEASE IDENTIFICATION]]
